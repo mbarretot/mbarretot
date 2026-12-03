@@ -29,6 +29,20 @@ A closer look at the ideas I explore through code.
 <table>
   <tr>
     <td width="50%" align="left" valign="top">
+      <h3>🏗️ Architecture Projects</h3>
+      <p><strong>Reference architectures, built and deployed for real.</strong></p>
+      <p>Hands-on labs where each use case is designed once and implemented on Azure and AWS with the same hexagonal Python core, OpenTofu IaC, local emulators first, and a documented teardown.</p>
+      <p><a href="https://github.com/mbarretot/architecture-projects">Explore the labs →</a></p>
+    </td>
+    <td width="50%" align="left" valign="top">
+      <h3>🏦 Pension Intake AI</h3>
+      <p><strong>AI that assists the analyst, never replaces the decision.</strong></p>
+      <p>Intelligent request intake for pension funds: OCR, LLM classification and summaries, content safety, and semantic search, with a human analyst closing every case. Built end to end on Azure and on AWS.</p>
+      <p><a href="https://github.com/mbarretot/pension-intake-ai">Explore the solution →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="left" valign="top">
       <h3>🧱 .NET Clean Architecture</h3>
       <p><strong>Business rules with clear, testable boundaries.</strong></p>
       <p>An API-first reference for catalog, inventory, and orders. Follow a business operation from HTTP through application handlers and domain rules to PostgreSQL.</p>
