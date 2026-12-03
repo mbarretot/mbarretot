@@ -1,7 +1,8 @@
 <img src="assets/images/banner.png" alt="Retrato ilustrado de Miguel Barreto junto a los logos de Azure, AWS y Google Cloud" width="100%" />
 
 <p align="center">
-  <strong>Hola, soy Miguel. Diseño sistemas, los construyo y cuento lo que aprendo en el camino.</strong>
+  <strong>Hola, soy Miguel. 👋</strong><br />
+  Diseño sistemas, los construyo y cuento lo que aprendo en el camino.
 </p>
 
 <p align="center">
