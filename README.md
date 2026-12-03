@@ -16,7 +16,7 @@
 
 Soy arquitecto de soluciones y vengo del desarrollo de software. Antes de elegir una tecnología, me gusta entender bien qué tiene que resolver el sistema, por qué importa y qué estamos dispuestos a ceder.
 
-Sigo escribiendo código: es mi forma de comprobar que un diseño funciona fuera del diagrama.
+Me gusta comprobar que un diseño funciona fuera del diagrama.
 
 ## Cómo trabajo
 
