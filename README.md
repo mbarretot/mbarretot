@@ -1,95 +1,47 @@
-<img src="assets/images/banner.png" alt="Illustrated portrait of Miguel Ángel Barreto with the title Solutions Architect and the line: problems first, thoughtful architecture" width="100%" />
+<img src="assets/images/banner.png" alt="Retrato ilustrado de Miguel Barreto junto a los logos de Azure, AWS y Google Cloud" width="100%" />
 
 <p align="center">
-  <strong>Architecture ideas, explored in code and shared in the open.</strong><br />
-  A software engineer's mindset applied to system design.
+  <strong>Hola, soy Miguel. Diseño sistemas, los construyo y cuento lo que aprendo en el camino.</strong>
 </p>
 
 <p align="center">
-  <a href="#about-me">About</a> &nbsp;·&nbsp;
-  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
-  <a href="#latest-writing">Writing</a> &nbsp;·&nbsp;
-  <a href="#connect">Connect</a>
+  <a href="#sobre-mí">Sobre mí</a> &nbsp;|&nbsp;
+  <a href="#cómo-trabajo">Cómo trabajo</a> &nbsp;|&nbsp;
+  <a href="#lo-que-escribo">Blog</a> &nbsp;|&nbsp;
+  <a href="#hablemos">Contacto</a>
 </p>
 
-## About Me
+## Sobre mí
 
-### 🧭 Start with the problem. Make the tradeoffs explicit.
+Soy arquitecto de soluciones y vengo del desarrollo de software. Antes de elegir una tecnología, me gusta entender bien qué tiene que resolver el sistema, por qué importa y qué estamos dispuestos a ceder.
 
-I translate business needs into clear technical solutions. Before choosing a framework or drawing a system boundary, I want to understand **what needs to work, why it matters, and what we are willing to trade off**.
+Sigo escribiendo código: es mi forma de comprobar que un diseño funciona fuera del diagrama.
 
-My software engineering background keeps architecture close to implementation. I'm interested in clean architecture, distributed systems, and cloud-native applications. More than that, I care about making those ideas useful without adding complexity.
+## Cómo trabajo
 
-**What I care about:** maintainability · clear decisions · code quality · shared learning.
+Tres principios que guían cada diseño:
 
-## Featured Projects
+- **🎯 El negocio manda, la tecnología acompaña.** Primero entender qué valor entrega el sistema; después elegir con qué construirlo.
+- **🔄 Diseñar para el cambio, no para un futuro imaginado.** Límites claros que permitan cambiar piezas, sin construir hoy lo que quizá nunca se necesite.
+- **🛠️ Si no se puede operar, no está terminado.** Un sistema también se diseña para verlo, desplegarlo y recuperarlo cuando falla.
 
-A closer look at the ideas I explore through code.
+**Áreas en las que trabajo:** arquitectura de soluciones, Azure y AWS, seguridad en la nube, IA aplicada, .NET y Python, infraestructura como código.
 
-<table>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <h3>🏗️ Architecture Projects</h3>
-      <p><strong>Reference architectures, built and deployed for real.</strong></p>
-      <p>Hands-on labs where each use case is designed once and implemented on Azure and AWS with the same hexagonal Python core, OpenTofu IaC, local emulators first, and a documented teardown.</p>
-      <p><a href="https://github.com/mbarretot/architecture-projects">Explore the labs →</a></p>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <h3>🏦 Pension Intake AI</h3>
-      <p><strong>AI that assists the analyst, never replaces the decision.</strong></p>
-      <p>Intelligent request intake for pension funds: OCR, LLM classification and summaries, content safety, and semantic search, with a human analyst closing every case. Built end to end on Azure and on AWS.</p>
-      <p><a href="https://github.com/mbarretot/pension-intake-ai">Explore the solution →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <h3>🧱 .NET Clean Architecture</h3>
-      <p><strong>Business rules with clear, testable boundaries.</strong></p>
-      <p>An API-first reference for catalog, inventory, and orders. Follow a business operation from HTTP through application handlers and domain rules to PostgreSQL.</p>
-      <p><a href="https://github.com/mbarretot/dotnet-clean-architecture">Explore the architecture →</a></p>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <h3>🔐 GitHub Actions → Azure OIDC</h3>
-      <p><strong>Deploy with federated identity, not a stored client secret.</strong></p>
-      <p>A reference lab for deploying an ASP.NET Core API to Azure App Service using GitHub Actions, OpenID Connect, and Microsoft Entra ID.</p>
-      <p><a href="https://github.com/mbarretot/github-actions-azure-oidc">Explore the deployment lab →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="left" valign="top">
-      <h3>🛒 eShop Modular Monolith</h3>
-      <p><strong>Module boundaries before microservices.</strong></p>
-      <p>An e-commerce backend in .NET with modules behind a single API host: Catalog implemented with CQRS and domain events; Basket and Ordering scaffolded. One deployable with clear seams, ready to split only when the business needs it.</p>
-      <p><a href="https://github.com/mbarretot/eshop-modular-monolith">Explore the repository →</a></p>
-    </td>
-    <td width="50%" align="left" valign="top">
-      <h3>☸️ Shopping Microservices on AKS</h3>
-      <p><strong>When the split is worth it, run it properly.</strong></p>
-      <p>A .NET API and web client with MongoDB, containerized and deployed to Azure Kubernetes Service with autoscaling and Azure DevOps pipelines.</p>
-      <p><a href="https://github.com/mbarretot/shopping-microservices-k8s">Explore the deployment →</a></p>
-    </td>
-  </tr>
-</table>
+## Lo que escribo
 
-## Latest Writing
+Escribo sobre arquitectura, soluciones en la nube y las decisiones detrás de cada diseño en **[Plano](https://www.planoarch.com)**, mi blog.
 
-Notes on architecture and cloud identity from [Plano](https://www.planoarch.com) (in Spanish).
+## Hablemos
 
-- **[Workload Identity Federation](https://www.planoarch.com/blog/workload-identity-federation)**: deploying from GitHub Actions to Azure without secrets.
-- **[Managed Identity](https://www.planoarch.com/blog/managed-identity)**: applications that authenticate without storing passwords.
-- **[Entra ID B2B](https://www.planoarch.com/blog/entra-id-b2b)**: collaborating with external users without managing their credentials.
-
-## Connect
-
-**Have a problem worth thinking through? Let's connect.**
+**¿Tienes un problema que vale la pena pensar a fondo? Conversemos.**
 
 <p>
-  <a href="https://www.planoarch.com"><img src="https://img.shields.io/badge/READ_THE_BLOG-PLANO-6E9BE8?style=for-the-badge&amp;labelColor=202B38" alt="Read the Plano blog" /></a>
-  <a href="https://miguelbarretodev.vercel.app"><img src="https://img.shields.io/badge/EXPLORE-PORTFOLIO-66899B?style=for-the-badge&amp;labelColor=202B38" alt="Explore my portfolio" /></a>
+  <a href="https://www.planoarch.com"><img src="https://img.shields.io/badge/LEE_EL_BLOG-PLANO-86C9A6?style=for-the-badge&amp;labelColor=1F2521" alt="Leer el blog Plano" /></a>
+  <a href="https://miguelbarretodev.vercel.app"><img src="https://img.shields.io/badge/MI-PORTAFOLIO-2F6B4F?style=for-the-badge&amp;labelColor=1F2521" alt="Ver mi portafolio" /></a>
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/miguelbarretotorres/"><img src="https://img.shields.io/badge/LinkedIn-365B78?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" /></a>
-  <a href="mailto:mabt2206@gmail.com"><img src="https://img.shields.io/badge/Email-52677A?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Send me an email" /></a>
-  <a href="https://github.com/mbarretot"><img src="https://img.shields.io/badge/GitHub-202B38?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Visit mbarretot on GitHub" /></a>
+  <a href="https://www.linkedin.com/in/miguelbarretotorres/"><img src="https://img.shields.io/badge/LinkedIn-1F2521?style=for-the-badge&amp;logo=linkedin&amp;logoColor=86C9A6" alt="Conectar en LinkedIn" /></a>
+  <a href="mailto:mabt2206@gmail.com"><img src="https://img.shields.io/badge/Correo-1F2521?style=for-the-badge&amp;logo=gmail&amp;logoColor=86C9A6" alt="Enviarme un correo" /></a>
+  <a href="https://github.com/mbarretot"><img src="https://img.shields.io/badge/GitHub-1F2521?style=for-the-badge&amp;logo=github&amp;logoColor=86C9A6" alt="Visitar mbarretot en GitHub" /></a>
 </p>
