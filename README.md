@@ -59,7 +59,7 @@ A closer look at the ideas I explore through code.
     <td width="50%" align="left" valign="top">
       <h3>🛒 eShop Modular Monolith</h3>
       <p><strong>Module boundaries before microservices.</strong></p>
-      <p>An e-commerce backend in .NET with Catalog, Basket, and Ordering modules behind a single API host. One deployable with clear seams, ready to split only when the business needs it.</p>
+      <p>An e-commerce backend in .NET with modules behind a single API host: Catalog implemented with CQRS and domain events; Basket and Ordering scaffolded. One deployable with clear seams, ready to split only when the business needs it.</p>
       <p><a href="https://github.com/mbarretot/eshop-modular-monolith">Explore the repository →</a></p>
     </td>
     <td width="50%" align="left" valign="top">
